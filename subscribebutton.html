@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Subscribe Button</title>
+
+  <style>
+    /* Center everything on the page */
+    body {
+      text-align: center;
+      margin-top: 100px;
+      font-family: Arial;
+    }
+
+    /* Button style */
+    button {
+      background-color: red;
+      color: white;
+      font-size: 20px;
+      padding: 15px 30px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+  </style>
+
+</head>
+<body>
+
+  <h2>My YouTube Channel</h2>
+
+  <!-- The Subscribe Button -->
+  <button onclick="subscribe()">Subscribe</button>
+
+  <!-- Message shown after clicking -->
+  <p id="msg"></p>
+
+  <script>
+    function subscribe() {
+      document.getElementById("msg").innerText = "✅ Subscribed! Thank you!";
+    }
+  </script>
+
+</body>
+</html>
+
